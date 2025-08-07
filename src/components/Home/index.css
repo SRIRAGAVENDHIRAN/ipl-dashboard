@@ -1,0 +1,76 @@
+/* Write your CSS here */
+.main-container {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  color: #fff;
+  font-family: Bree Serif;
+}
+.ipl-logo {
+  width: 30px;
+}
+.home-heading-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ipl-heading {
+  font-size: 40px;
+}
+.ipl-teams-card-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  width: 80%;
+}
+.team-card-list {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+
+  width: 100%;
+  padding: 20px;
+}
+.team-card-image {
+  min-width: 60px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+}
+.team-card-name {
+  text-align: center;
+}
+.team-card-links {
+  color: #fff;
+  text-decoration: none;
+  width: 40%;
+  min-height: 120px;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  flex-grow: 1;
+}
+
+@media (max-width: 767px) {
+  .main-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  }
+  .team-card-image {
+    min-width: 40px;
+  }
+}
+
+@media (max-width: 500px) {
+  .team-card-links {
+    width: 100%;
+  }
+  .team-card-image {
+    min-width: 30px;
+  }
+}

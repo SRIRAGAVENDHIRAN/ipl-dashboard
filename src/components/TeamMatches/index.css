@@ -1,0 +1,50 @@
+/* Write your CSS here */
+* {
+  font-family: Bree Serif;
+}
+.team-matches-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+.team-banner-image {
+  width: 100%;
+}
+.latest-matches-title {
+  color: #fff;
+  font-size: 18px;
+}
+
+.MI {
+  background-image: linear-gradient(to bottom, #13418b, #0f172a);
+}
+.SRH {
+  background-image: linear-gradient(to bottom, #f26d22, #0f172a);
+}
+.CSK {
+  background-image: linear-gradient(to bottom, #f7db00, #0f172a);
+}
+.RCB {
+  background-image: linear-gradient(to bottom, #d91c1f, #0f172a);
+}
+.KKR {
+  background-image: linear-gradient(to bottom, #1e293b, #0f172a);
+}
+.RR {
+  background-image: linear-gradient(to bottom, #4f5db0, #0f172a);
+}
+.KXP {
+  background-image: linear-gradient(to bottom, #a4261d, #0f172a);
+}
+.DC {
+  background-image: linear-gradient(to bottom, #13418b, #0f172a);
+}
+
+.recent-match-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  gap: 20px;
+}

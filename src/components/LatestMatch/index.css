@@ -1,0 +1,60 @@
+/* Write your CSS here */
+.latest-match-card-content {
+  display: flex;
+  justify-content: space-around;
+  color: #fff;
+  background-color: #0f172a;
+  padding: 30px;
+}
+.second-card-heading {
+  font-size: 14px;
+  font-weight: bold;
+}
+.competing-team-name {
+  font-size: 24px;
+  font-weight: bold;
+}
+.first-card {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.competing-team-logo {
+  min-width: 120px;
+  max-width: 200px;
+}
+.second-card {
+  text-align: end;
+}
+.content-second-card,
+.content-first-card {
+  font-size: 12px;
+}
+.first-card-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.line-break {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .latest-match-card-content {
+    display: flex;
+    flex-direction: column;
+  }
+  .second-card {
+    text-align: start;
+  }
+  .line-break {
+    display: block;
+    margin: 0;
+    color: #475569;
+  }
+  .competing-team-logo {
+   min-width: 60px;
+   max-width: 140px;
+  }
+}

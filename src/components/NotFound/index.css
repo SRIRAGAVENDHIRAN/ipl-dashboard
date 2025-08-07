@@ -1,0 +1,18 @@
+/* Write your CSS here */
+.not-found-container {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+  font-family: Bree Serif;
+}
+
+@media (min-width: 768px) {
+  .not-found-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  }
+}
